@@ -4,7 +4,7 @@ In a Progressive Web App, the JSON-based [Web App Manifest](https://w3c.github.i
 
 # 1. Switch Branch
 
-Please run the following commands on your command line, e.g. in the root `angular-connect-2018-pwa` root folder:
+Please run the following commands on your command line, e.g. in the root `basta-spring-2019-pwa-workshop` root folder:
 
 ```
 $ git reset --hard
