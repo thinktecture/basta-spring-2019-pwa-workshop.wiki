@@ -34,7 +34,7 @@ OK - so now, open one more terminal, navigate to the folder where you downloaded
 **macOS/Linux**
 
 ```
-$ ./ngrok http 9090 --host-header=localhost --region=eu #for the API
+$ ./ngrok http 9090 --host-header=localhost --region=eu
 ```
 
 **Windows**
@@ -66,13 +66,13 @@ Open a new terminal/command line and run:
 **macOS/Linux**
 
 ```
-$ ./ngrok http 4200 --host-header=localhost --region=eu #for the client app
+$ ./ngrok http 4200 --host-header=localhost --region=eu
 ```
 
 **Windows**
 
 ```
-ngrok http 4200 --host-header=localhost --region=eu #for the client app
+ngrok http 4200 --host-header=localhost --region=eu
 ```
 
 Use the public HTTPS URL shown by ngrok to launch the demo application on your mobile device.
