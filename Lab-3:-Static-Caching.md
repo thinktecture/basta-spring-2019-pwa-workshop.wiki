@@ -27,7 +27,7 @@ Currently, there are two asset groups: `app` and `assets`.
 # 3. Registering for Updates
 After installing the Service Worker, cached versions will now be used. However, the files placed on the server could change. In this case, you would like to inform your users about updated application versions found on the server. Fortunately, the `@angular/service-worker` package provides an easy-to-use service for this scenario: `SwUpdate`.
 
-This service offers an `available` observable which is triggered whenever there’s an update. Please adjust the `register` method of the `UpdateService` found in `client/src/modules/app/services/update.service.ts` to show a notification in case there’s updated content. You might use the `NotificationService` provided in the `constructor`.
+This service offers an `available` observable which is triggered whenever there’s an update. Please adjust the `register` method of the `UpdateService` found in `client/src/modules/app/services/update.service.ts` to show a notification in case there’s updated content. You might use the `NotificationService` provided in the `constructor`. On the `NotificationService` there is a method `showNotification` where you can pass a title and a message.
 
 # 4. Test static caching
 The Service Worker is only included in production builds. Please stop the previous test server running inside the `client` directory and run:
