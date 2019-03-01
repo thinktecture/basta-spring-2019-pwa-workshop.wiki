@@ -23,7 +23,7 @@ $ npm install
 Before we add server-side rendering to our project, let’s first check the existing build output. Please run:
 
 ```
-$ ng build
+$ npx ng build
 ```
 
 In `dist/index.html`, you should see the following content of `app-root`: 
@@ -40,7 +40,7 @@ In `dist/index.html`, you should see the following content of `app-root`:
 Next, we’d like to generate the app shell. Fortunately, the Angular CLI has a schematic for this task. Please run on your console:
 
 ```
-$ ng g appShell --client-project=sample-app --universal-project=server-app
+$ npx ng g appShell --client-project=sample-app --universal-project=server-app
 ```
 
 # 5. Adjustments
@@ -65,7 +65,7 @@ And line 17 to:
 Now let’s run the App Shell generation by executing the following command:
 
 ```
-$ ng run sample-app:app-shell
+$ npx ng run sample-app:app-shell
 ```
 
 # 7. Inspect updated index.html
