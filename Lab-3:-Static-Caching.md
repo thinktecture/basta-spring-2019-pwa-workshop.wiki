@@ -11,7 +11,7 @@ $ git checkout workshop/lab3
 ```
 
 # 2. Visiting ngsw-config.json
-Caching is configured in`ngsw-config.json`. You can find the config in the `client/src` folder. Apart from the `index` property, the configuration file specifies `assetGroups` per default. You could also add `dataGroups` which can be used for dynamic caching or an arbitrary `appData` object which holds metadata for this Service Worker file version.
+Caching is configured in`ngsw-config.json`. You can find the config in the `client` folder. Apart from the `index` property, the configuration file specifies `assetGroups` per default. You could also add `dataGroups` which can be used for dynamic caching or an arbitrary `appData` object which holds metadata for this Service Worker file version.
 
 Currently, there are two asset groups: `app` and `assets`.
 
