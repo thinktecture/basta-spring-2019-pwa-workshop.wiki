@@ -20,7 +20,6 @@ Please implement the following functions of the `TodoService`. You can refer to 
 - [ ] Implement the `getAll` method
 - [ ] Implement the `add` method
 - [ ] Implement the `update` method
-- [ ] Implement the `delete` method
 
 # 3. Have the API Running
 Before we can actually synchronize our data between server and client, make sure your API is still running. If it isn’t, please open a new terminal/command line in the `api` directory and enter the following:
